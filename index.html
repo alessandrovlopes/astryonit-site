@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astryon IT Consulting | Automação, IA, Microsoft 365 e Infraestrutura</title>
+<meta name="description" content="Astryon IT Consulting: automação de processos com IA, Microsoft 365, monitoração e infraestrutura em nuvem.">
+<meta name="theme-color" content="#050d1f">
+<meta property="og:title" content="Astryon IT Consulting">
+<meta property="og:description" content="Automação com IA, Microsoft 365, monitoração e infraestrutura em nuvem.">
+<meta property="og:image" content="https://astryonit.com/assets/hero-poster.jpg">
+<link rel="preload" as="image" href="assets/hero-poster.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%2322d3ee%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-family=%27Arial%27 font-weight=%27800%27 font-size=%2720%27 text-anchor=%27middle%27 fill=%27%2304101f%27%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#inicio"><span class="logo">A</span> Astryon<span class="dim">IT</span></a>
+  <nav>
+    <a href="#pessoas" data-go="1">Pessoas</a><a href="#servicos">Serviços</a><a href="#ia">IA</a><a href="#metodo">Método</a><a href="#projetos">Projetos</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO com vídeo -->
+<section id="inicio" class="hero" aria-roledescription="carrossel">
+  <!-- tela 1: globo -->
+  <div class="slide s1 active" data-i="0" aria-label="Tela 1 de 2">
+    <div class="hero-media" aria-hidden="true">
+      <canvas id="globe"></canvas>
+      <div class="hero-shade"></div>
+      <figure class="tphoto" id="tphoto"><img alt=""><figcaption><b></b><span></span></figcaption></figure>
+    </div>
+    <div class="hero-inner">
+      <p class="eyebrow anim"><span class="dot"></span> OPERANDO · ASTRYON IT CONSULTING</p>
+      <h1 class="anim">Tecnologia que<br><span class="grad" id="rot">automatiza</span><span class="caret">|</span></h1>
+      <p class="lead anim">Automação com IA, Microsoft 365, monitoração e infraestrutura em nuvem. Soluções práticas, bem documentadas e feitas para rodar sozinhas.</p>
+      <p class="areas anim">Microsoft 365 <i></i> Automação <i></i> IA aplicada <i></i> Nuvem <i></i> Monitoração</p>
+    </div>
+  </div>
+  <!-- tela 2: pessoas -->
+  <div class="slide s2" data-i="1" id="pessoas" aria-label="Tela 2 de 2">
+    <div class="s2-glow" aria-hidden="true"></div>
+    <div class="hero-inner split people">
+      <div>
+        <p class="eyebrow anim"><span class="dot"></span> PESSOAS NO CENTRO</p>
+        <h1 class="anim h1-people">Tecnologia que trabalha para as <span class="grad">pessoas</span></h1>
+        <p class="lead anim">Automação e IA só fazem sentido quando liberam tempo de quem está do outro lado: a equipe que atende, quem decide e quem precisa que tudo simplesmente funcione.</p>
+        <p class="areas anim">Ouvir <i></i> Desenhar <i></i> Automatizar <i></i> Acompanhar</p>
+      </div>
+      <div class="mosaic">
+        <figure class="ph big anim"><img src="assets/foto-equipe.jpg" alt="Equipe reunida em volta de um notebook"></figure>
+        <figure class="ph anim"><img src="assets/foto-colegas.jpg" alt="Duas colegas trabalhando juntas no notebook"></figure>
+        <figure class="ph anim"><img src="assets/foto-suporte.jpg" alt="Atendente de suporte com headset"></figure>
+      </div>
+    </div>
+  </div>
+  <div class="dots" role="tablist" aria-label="Escolher tela">
+    <button role="tab" class="on" data-go="0" aria-label="Tela 1: tecnologia"><i></i></button>
+    <button role="tab" data-go="1" aria-label="Tela 2: pessoas"><i></i></button>
+  </div>
+  <a class="scroll-hint" href="#stack" aria-label="Rolar para baixo"><i></i></a>
+</section>
+
+<!-- faixa de tecnologias -->
+<div id="stack" class="marquee" aria-label="Tecnologias">
+  <div class="track">
+    <span>Microsoft 365</span><span>Entra ID</span><span>Intune</span><span>Exchange Online</span><span>n8n</span><span>Python</span><span>PowerShell</span><span>Docker</span><span>Linux</span><span>Oracle Cloud</span><span>Agentes de IA</span><span>Gemini</span><span>Claude</span><span>Backblaze B2</span><span>SPF · DKIM · DMARC</span><span>ITIL</span><span>Scrum</span>
+    <span>Microsoft 365</span><span>Entra ID</span><span>Intune</span><span>Exchange Online</span><span>n8n</span><span>Python</span><span>PowerShell</span><span>Docker</span><span>Linux</span><span>Oracle Cloud</span><span>Agentes de IA</span><span>Gemini</span><span>Claude</span><span>Backblaze B2</span><span>SPF · DKIM · DMARC</span><span>ITIL</span><span>Scrum</span>
+  </div>
+</div>
+
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <h2 class="reveal"><span class="tag">SERVIÇOS</span>O que a Astryon faz</h2>
+  <div class="grid">
+    <article class="card reveal">
+      <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="s" d="M14 34h22a8 8 0 0 0 1-15.9A11 11 0 0 0 16 16a9 9 0 0 0-2 18z"/><path class="s a" d="M18 27h12M24 21v12"/></svg>
+      <h3>Microsoft 365</h3><p>Administração de tenant, Entra ID, Intune, Exchange Online, Teams, licenciamento e migrações entre tenants.</p></article>
+    <article class="card reveal">
+      <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle class="s" cx="10" cy="24" r="4"/><circle class="s" cx="38" cy="12" r="4"/><circle class="s" cx="38" cy="36" r="4"/><path class="s a dash" d="M14 24h8l6-12h6M22 24l6 12h6"/></svg>
+      <h3>Automação de processos</h3><p>Fluxos com n8n, Python e PowerShell que eliminam tarefas manuais e repetitivas, com alertas no Telegram e no e-mail.</p></article>
+    <article class="card reveal">
+      <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><rect class="s" x="12" y="12" width="24" height="24" rx="4"/><rect class="s a" x="19" y="19" width="10" height="10" rx="2"/><path class="s" d="M18 6v6M24 6v6M30 6v6M18 36v6M24 36v6M30 36v6M6 18h6M6 24h6M6 30h6M36 18h6M36 24h6M36 30h6"/></svg>
+      <h3>IA aplicada</h3><p>Agentes e fluxos que leem, classificam, resumem e escrevem, sempre com uma pessoa aprovando o que importa.</p></article>
+    <article class="card reveal">
+      <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><rect class="s" x="8" y="8" width="32" height="10" rx="2"/><rect class="s" x="8" y="22" width="32" height="10" rx="2"/><path class="s" d="M8 40h32"/><circle class="f blink" cx="14" cy="13" r="1.6"/><circle class="f blink d2" cx="14" cy="27" r="1.6"/><path class="s a" d="M24 13h10M24 27h10"/></svg>
+      <h3>Infraestrutura em nuvem</h3><p>VPS, contêineres, DNS, e-mail e backup em nuvem, com foco em estabilidade, segurança e custo baixo.</p></article>
+    <article class="card reveal">
+      <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="s" d="M6 34l8-10 7 6 9-14 12 10"/><path class="s a dash" d="M6 40h36"/><circle class="f" cx="30" cy="16" r="2.2"/></svg>
+      <h3>Monitoração</h3><p>Painéis com servidores, fluxos, cotas, consumo e custos, com alertas antes de o problema virar incidente.</p></article>
+    <article class="card reveal">
+      <svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path class="s" d="M24 6l14 6v10c0 9-6 16-14 20-8-4-14-11-14-20V12z"/><path class="s a" d="M18 24l4 4 8-9"/></svg>
+      <h3>Segurança e suporte</h3><p>Identidade e acesso, e-mail com SPF, DKIM e DMARC, processos de atendimento e documentação em português e inglês.</p></article>
+  </div>
+</section>
+
+<!-- IA APLICADA -->
+<section id="ia">
+  <div class="split">
+    <div class="reveal">
+      <h2><span class="tag">IA APLICADA</span>Inteligência artificial que trabalha, não que enfeita</h2>
+      <p class="body">A IA entra onde poupa tempo de verdade: ler grandes volumes de informação, dar nota ao que é relevante, rascunhar textos e acionar o próximo passo do fluxo. As decisões importantes continuam com quem é responsável por elas.</p>
+      <ul class="checks">
+        <li>Curadoria de conteúdo com nota e justificativa geradas por IA</li>
+        <li>Aprovação humana pelo Telegram antes de qualquer publicação</li>
+        <li>Textos revisados para soar naturais, não automáticos</li>
+        <li>Tudo registrado e documentado, sem caixa-preta</li>
+      </ul>
+    </div>
+    <div class="ia-visual reveal">
+    <figure class="ph ia-photo"><img src="assets/foto-ia.jpg" alt="Pessoas trabalhando ao lado de um robô" loading="lazy"></figure>
+    <div class="term" aria-label="Demonstração de um fluxo com IA">
+      <div class="term-h"><i></i><i></i><i></i><span>fluxo · curadoria · demonstração</span></div>
+      <div class="pipe">
+        <div class="node" data-step="0"><b>Coleta</b><span>feeds e fontes</span></div>
+        <div class="node" data-step="1"><b>IA avalia</b><span>nota e motivo</span></div>
+        <div class="node" data-step="2"><b>Aprovação</b><span>Telegram</span></div>
+        <div class="node" data-step="3"><b>Publica</b><span>LinkedIn</span></div>
+      </div>
+      <pre id="log"></pre>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- faixa com vídeo -->
+<section class="band" aria-label="Destaque">
+  <img class="band-img" src="assets/foto-noite.jpg" alt="" aria-hidden="true" loading="lazy">
+  <div class="band-inner reveal">
+    <p class="big-quote">Feito para <span class="grad">rodar sozinho</span>.<br>Acompanhado de perto.</p>
+    <p class="body">Cada solução nasce com monitoração, alertas, backup e documentação. Você só é chamado para as decisões que importam.</p>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section id="metodo">
+  <h2 class="reveal"><span class="tag">MÉTODO</span>Como um projeto anda</h2>
+  <ol class="steps">
+    <li class="reveal"><span class="n">01</span><h3>Diagnóstico</h3><p>Entender o processo, o que dói e o que pode ser medido.</p></li>
+    <li class="reveal"><span class="n">02</span><h3>Desenho</h3><p>Fluxo, responsáveis e pontos de aprovação definidos antes de qualquer código.</p></li>
+    <li class="reveal"><span class="n">03</span><h3>Automação</h3><p>Construção em etapas, com testes guiados e critério claro de passou ou falhou.</p></li>
+    <li class="reveal"><span class="n">04</span><h3>Operação</h3><p>Monitoração, backup e documentação atualizada para o sistema seguir rodando.</p></li>
+  </ol>
+</section>
+
+<!-- PROJETOS -->
+<section id="projetos">
+  <h2 class="reveal"><span class="tag">PROJETOS</span>Laboratório em produção</h2>
+  <div class="split">
+    <div class="reveal">
+      <figure class="ph wide"><img src="assets/foto-servidores.jpg" alt="Técnico trabalhando no rack de servidores" loading="lazy"></figure>
+      <p class="body">Os projetos da Astryon rodam em subdomínios próprios, sobre servidores em nuvem. O painel ao lado é uma demonstração animada do estilo da Central de Operações.</p>
+      <ul class="list">
+        <li><b>Central de Operações</b><span>Monitoração de servidores, fluxos, cotas e custos em tempo real, com acesso por usuário.</span></li>
+        <li><b>Curadoria automatizada</b><span>Fluxos que coletam, avaliam e publicam conteúdo com apoio de IA.</span></li>
+        <li><b>Chamados</b><span>Painel de atendimento e acompanhamento <em class="soon">em breve</em></span></li>
+      </ul>
+    </div>
+    <div class="panel reveal" id="panel">
+      <div class="panel-h"><span>SERVIDORES · demonstração</span><span class="live"><i class="dot"></i>AO VIVO</span></div>
+      <div class="m" data-name="vps-a"><label>vps-a <em>CPU</em></label><div class="bar"><i></i></div><b></b></div>
+      <div class="m" data-name="vps-b"><label>vps-b <em>CPU</em></label><div class="bar"><i></i></div><b></b></div>
+      <div class="m" data-name="vps-c"><label>vps-c <em>Memória</em></label><div class="bar"><i></i></div><b></b></div>
+      <div class="kpis">
+        <div><small>Fluxos ativos</small><b id="k1">12</b></div>
+        <div><small>Execuções hoje</small><b id="k2">0</b></div>
+        <div><small>Alertas</small><b id="k3" class="ok">0</b></div>
+      </div>
+      <div class="spark" id="spark"></div>
+      <div class="panel-f"><span id="clock">--:--:--</span><span>atualiza a cada 2 s</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <span>© <span id="y"></span> Astryon IT Consulting · astryonit.com</span>
+  <a class="mail" href="mailto:alopes@astryonit.com">alopes@astryonit.com</a>
+  <span class="status"><i class="dot"></i>todos os sistemas operando</span>
+</footer>
+<script src="globe.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
