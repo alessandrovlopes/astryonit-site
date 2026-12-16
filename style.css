@@ -10,7 +10,7 @@ body{background:var(--bg);color:var(--txt);font:16px/1.6 system-ui,-apple-system
 .nav.solid{background:rgba(5,13,31,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:var(--line);padding:12px 5vw}
 .brand{display:flex;align-items:center;gap:10px;color:var(--txt);text-decoration:none;font-weight:700;letter-spacing:.5px}
 .brand .dim{color:var(--cy);margin-left:2px}
-.logo{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--cy),#3b82f6);color:#04101f;font-weight:800;box-shadow:0 0 24px rgba(34,211,238,.35)}
+.logo{display:block;width:38px;height:38px;filter:drop-shadow(0 0 10px rgba(34,211,238,.35))}
 nav a{color:var(--dim);text-decoration:none;margin-left:22px;font-size:13px;letter-spacing:1.2px;text-transform:uppercase;transition:.2s}
 nav a:hover{color:var(--cy)}
 .nav-cta{color:var(--cy)!important;border:1px solid rgba(34,211,238,.45);padding:7px 14px;border-radius:8px}
